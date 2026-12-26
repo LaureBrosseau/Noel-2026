@@ -1,4 +1,4 @@
-# Une escapade à Laguardia
+# kdo 2026
 
 Site en HTML, CSS et JavaScript, sans compilation.
 
